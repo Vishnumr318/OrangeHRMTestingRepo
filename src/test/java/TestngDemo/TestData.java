@@ -8,6 +8,6 @@ public class TestData {
     public Object[][] creddetails() {
         return new Object[][]{
                 {"Admin", "admin123"}
-        }
+        };
     }
 }
